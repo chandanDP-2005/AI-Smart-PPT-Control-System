@@ -1,8 +1,6 @@
 
 AI Smart PPT Control System
 
-Major Project: AI-Based Smart Presentation Control Using Hand Gesture and Voice Recognition
-
 Requirements:
 Python 3.10
 
